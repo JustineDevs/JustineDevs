@@ -1,13 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=%F0%9F%91%8BHi%2C+thanks+for+visiting+my+profile)](https://git.io/typing-svg)
-<p align="center">
-  <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&amp;mode=dark&amp;image=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5616AQGP1KJ3A3zCXQ%2Fprofile-displaybackgroundimage-shrink_350_1400%2FB56Z.B6RRqKUAY-%2F0%2F1784590964070%3Fe%3D1787788800%26v%3Dbeta%26t%3Dgl6WOe6j8NDVBCh5bE3wmcoJ8gC_PjFGkMQal5q2Glc" />
-  
-</p>
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JustineDevs&theme=0)](https://git-wrapped.com/profiles/JustineDevs)
 
 <p align="center">
-  <a href="https://github.com/JustineDevs">
-    <img src="https://img.shields.io/badge/GitHub-Visit-333333?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" alt="GitHub">
-  </a>
 
   <a href="https://x.com/traderg">
     <img src="https://img.shields.io/badge/Follow-333333?style=for-the-badge&logo=x&logoColor=white&labelColor=333333" alt="X">
