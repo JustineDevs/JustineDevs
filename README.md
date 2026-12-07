@@ -23,12 +23,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/jstn-sdk/ma"><img alt="downloads" src="https://shieldcn.dev/npm/dm/ma.svg?variant=secondary" /></a>
-  <a href="https://www.npmjs.com/jstn-sdk/rcs"><img alt="downloads" src="https://shieldcn.dev/npm/dm/rcs.svg?variant=secondary" /></a>
-  <a href="https://www.npmjs.com/package/go-mirofish-sdk"><img alt="downloads" src="https://shieldcn.dev/npm/dm/go-mirofish-sdk.svg?variant=secondary" /></a>
-</p>
-
-<p align="center">
   <img alt="badge group" src="https://shieldcn.dev/group/github/sponsors/justinedevs+views/user/justinedevs.svg?variant=secondary" />
 </p>
 
@@ -426,6 +420,18 @@ Frameworks             |  Language
           width="100%"
           src="https://bentos.jkominovic.dev/api/v1/bento-cards?url=https%3A%2F%2Fmedium.com%2F%40justinedevs&size=square"
           alt="Medium"
+        >
+      </a>
+    </td>
+  </tr>
+
+  <!-- CoderCard row -->
+  <tr>
+    <td colspan="4" align="center">
+      <a href="https://coderlegion.com/user/JustineDevs?ref=4894&utm_source=codercard&utm_medium=embed">
+        <img
+          src="https://coderlegion.com/codercard/JustineDevs.svg"
+          alt="CoderCard for @JustineDevs"
         >
       </a>
     </td>
