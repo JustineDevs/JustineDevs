@@ -21,9 +21,17 @@
 
 ## Overview
 
-Technical & Logical | 2yrs | Software Developer | Website Developer | Entry-Mid Level | Backend / Frontend | AI-native Agents | Blockchain Infrastructure | Developer Experience
+Software Engineer | 2 Years of Independent Development | AI-Native Systems | Cloud Infrastructure | Developer Tooling | System Architecture
 
-I’m a software developer, AI-native product builder, and technical content creator based in the Philippines. I focus on AI agent workflows, blockchain infrastructure, developer experience, and production-oriented web applications. I actively share my technical perspectives, experiments, and lessons through open-source projects and social platforms.
+I'm an early-career software engineer and AI-native product builder based in the Philippines, with two years of independent project development and technical startup experience.
+
+My work focuses on systems architecture, AI agent orchestration, developer infrastructure, and software delivery. I have hands-on experience managing Linux servers, containerized applications, networking, security, and self-hosted infrastructure.
+
+Previously, I co-founded HyperKit Labs, where I directed AI-assisted development, product architecture, and infrastructure operations.
+
+Currently, I'm strengthening my programming fundamentals and cloud engineering competencies, with a focus on AWS, infrastructure automation, distributed systems, and operational reliability.
+
+I actively share my technical research, engineering experiments, and learning journey through open-source projects and technical content.
 
 <p align="center">
   <img alt="chart" src="https://shieldcn.dev/chart/github/commits/justinedevs.svg?bg=transparent&amp;border=false&amp;logo=false&amp;width=1030&amp;title=Total+Activity&amp;icon=github" />
