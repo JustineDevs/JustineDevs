@@ -1,30 +1,30 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=%F0%9F%91%8BHi%2C+thanks+for+visiting+my+profile)](https://git.io/typing-svg)
 
-<p align="center">
-
-  <a href="https://x.com/traderg">
-    <img src="https://img.shields.io/badge/Follow-333333?style=for-the-badge&logo=x&logoColor=white&labelColor=333333" alt="X">
-  </a>
-
-  <a href="https://jstn.site">
-    <img src="https://img.shields.io/badge/Website-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Website">
-  </a>
-
-  <a href="https://buymeacoffee.com/justinedevs">
-    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Coffee">
-  </a>
-
-  <!-- CoderCard row -->
+<!-- Coder Legion -->
+  <p align="center">
   <tr>
     <td colspan="4" align="center">
       <a href="https://coderlegion.com/user/JustineDevs?ref=4894&utm_source=codercard&utm_medium=embed">
         <img
           src="https://coderlegion.com/codercard/JustineDevs.svg"
-          alt="CoderCard for @JustineDevs"
-        >
+          alt="CoderCard for @JustineDevs">
       </a>
     </td>
   </tr>
+</p>
+  <p align="center">
+    
+  <a href="https://x.com/traderg">
+    <img src="https://img.shields.io/badge/Follow-333333?style=for-the-badge&logo=x&logoColor=white&labelColor=333333" alt="X">
+  </a>
+
+  <a href="https://jstnsite.vercel.app">
+    <img src="https://img.shields.io/badge/Website-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Website">
+  </a>
+
+  <a href="https://buymeacoffee.com/justinedevs">
+    <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Coffee">
+  </a>  
   
 </p>
 
