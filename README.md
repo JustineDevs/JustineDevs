@@ -13,10 +13,19 @@
   <a href="https://buymeacoffee.com/justinedevs">
     <img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-333333?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=333333" alt="Buy Me a Coffee">
   </a>
-</p>
 
-<p align="center">
-  <img alt="badge group" src="https://shieldcn.dev/group/github/sponsors/justinedevs+views/user/justinedevs.svg?variant=secondary" />
+  <!-- CoderCard row -->
+  <tr>
+    <td colspan="4" align="center">
+      <a href="https://coderlegion.com/user/JustineDevs?ref=4894&utm_source=codercard&utm_medium=embed">
+        <img
+          src="https://coderlegion.com/codercard/JustineDevs.svg"
+          alt="CoderCard for @JustineDevs"
+        >
+      </a>
+    </td>
+  </tr>
+  
 </p>
 
 ## Overview
@@ -340,8 +349,8 @@ Frameworks             |  Language
       <a href="https://lnkd.in/p/ghZps6Hk">
         <img
           width="100%"
-          src="https://media.licdn.com/dms/image/v2/D5622AQH3B3fgNBtuEw/feedshare-shrink_1280/B56Z6VR1_8HUAM-/0/1780620943609?e=1792022400&v=beta&t=awgx0CNZNkjDBL4dyLllFbK-HhcT6ChW-X_JFwraaKg"
-          alt="Founder Certificate"
+          src="https://github.com/user-attachments/assets/c2c0c0ec-bf88-4ab3-8f23-ceb08c5525b6"
+          alt="FS26-1 Certificate"
         >
       </a>
       <br>
@@ -425,24 +434,4 @@ Frameworks             |  Language
       </a>
     </td>
   </tr>
-
-  <!-- CoderCard row -->
-  <tr>
-    <td colspan="4" align="center">
-      <a href="https://coderlegion.com/user/JustineDevs?ref=4894&utm_source=codercard&utm_medium=embed">
-        <img
-          src="https://coderlegion.com/codercard/JustineDevs.svg"
-          alt="CoderCard for @JustineDevs"
-        >
-      </a>
-    </td>
-  </tr>
 </table>
-
-### Blogs
-
-<div data-importer="activities" align="center" style="width: 100%">
-  <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@justinedevs/1">
-    <img style="width: 100%" src="https://github-readme-medium-recent-article.vercel.app/medium/@justinedevs/1" alt="Medium post 2"  />
-  </a>
-</div>
